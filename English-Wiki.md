@@ -15,7 +15,7 @@ Mainly used for mobile phone online play computer video and other large storage 
 3. [MX Player (Video Player)](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.ad)
 
 # How to use
-1. clone this project to your Tomcat
+1. clone this project to your `Tomcat/webapps`
 2. Configure Tomcat and Java environment variables
 3. Turn off the firewall
 4. Will need to share the file into the project, run `Tomcat/bin/startup.bat`
