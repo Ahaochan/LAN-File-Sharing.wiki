@@ -19,7 +19,7 @@ Mainly used for mobile phone online play computer video and other large storage 
 2. Configure Tomcat and Java environment variables
 3. Turn off the firewall
 4. Will need to share the file into the project, run `Tomcat/bin/startup.bat`
-5. In the browser's address bar enter the Tomcat LAN ip, copy the video link to the MX Player, select the network streaming media to play.
+5. In the browser's address bar enter the Tomcat LAN ip, just like `http://ip:8080/LAN-File-Sharing`, copy the video link to the MX Player, select the network streaming media to play.
 
 # License
 GNU General Public License v3.0
