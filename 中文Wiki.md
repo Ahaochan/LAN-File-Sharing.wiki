@@ -15,11 +15,11 @@
 3. [MX Player视频播放器](https://www.baidu.com/s?wd=MXPlayer)
 
 # 使用说明
-1. clone本项目到本地Tomcat
+1. clone本项目到本地`Tomcat/webapps`
 2. [配置Tomcat和Java的环境变量](https://www.baidu.com/s?wd=tomcat%20配置环境)
 3. [关闭防火墙](https://www.baidu.com/s?wd=关闭防火墙)
 4. 将需要共享的文件放入本项目下, 运行Tomcat/bin目录下的startup.bat
-5. 在浏览器的地址栏输入Tomcat局域网ip, 复制视频的链接到MX Player, 选择网络流媒体播放即可.
+5. 在浏览器的地址栏输入Tomcat局域网ip, 如`http://ip:8080/LAN-File-Sharing`, 复制视频的链接到MX Player, 选择网络流媒体播放即可.
 
 # 许可证
 GNU General Public License v3.0
